@@ -17,9 +17,9 @@ when it also has an Ed25519 key
 [release](https://github.com/SessionLayer/Gateway/releases/tag/v1.0.1)). The other components stay at 1.0.0.
 
 - [Release notes for 1.0.0](releases/1.0.0.html)
-- [Documentation for 1.0](https://github.com/SessionLayer/Documentation/tree/v1.0.0/docs), the
-  `v1.0.0` tag of the Documentation repository
-- [Support policy](https://github.com/SessionLayer/Documentation/blob/v1.0.0/docs/operations/compatibility.md#support-and-end-of-life):
+- [Documentation for 1.0](https://github.com/SessionLayer/Documentation/tree/v1.0.1/docs), the
+  `v1.0.1` tag of the Documentation repository
+- [Support policy](https://github.com/SessionLayer/Documentation/blob/v1.0.1/docs/operations/compatibility.md#support-and-end-of-life):
   1.0 is supported until 1.2 ships
 - Releases: [Control Plane](https://github.com/SessionLayer/ControlPlane/releases/tag/v1.0.0),
   [Gateway](https://github.com/SessionLayer/Gateway/releases/tag/v1.0.0) (and [1.0.1](https://github.com/SessionLayer/Gateway/releases/tag/v1.0.1)),
